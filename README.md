@@ -1,7 +1,7 @@
 # WhisperTether — distribution
 
 This repository hosts the published Android APKs, SHA-256 sidecars, and
-release notes for [Hotspot Helper](https://laupin.ca/apps/whispertether/),
+release notes for [WhisperTether](https://laupin.ca/apps/whispertether/),
 a Laupin app.
 
 The source code lives in a separate repository. This one is binary
